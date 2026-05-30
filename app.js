@@ -28,9 +28,9 @@ console.log("Port:", process.env.PORT);
 const PORT = process.env.PORT;
 const mongoURI = process.env.mongoURI;
 
-// app.get("/", (req, res) => {
-//   res.send("Hello, World from Express!");
-// });
+app.get("/", (req, res) => {
+  res.send("Hello, World from Express!");
+});
 
 app.use("/api", userRoutes);
 app.use("/api", productRoutes);
